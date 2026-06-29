@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներեն. Թվեր և Ժամ",
+  "description": "Իսպաներեն թվերի (1-200) և ժամերի ուսուցման խաղ հայերեն բացատրություններով և գեղեցիկ ժամացույցով",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
